@@ -4,3 +4,4 @@ FinOpsFlow is a Data Analytics project developed by Group No. 3 for cloud cost o
 
 Learning Git and GitHub commits.
 Today I learned how to add, commit and push changes to GitHub using the VS Code terminal.
+Day 4: Today I practiced Git commands and learned how to push my daily work to GitHub properly.
